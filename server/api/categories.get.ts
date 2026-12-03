@@ -4,6 +4,7 @@ import type { Categories } from "~~/server/types";
 export default defineEventHandler(async (event) => {
     try {
         const posts = await queryCollection(event, 'blog')
+            .where('published', '=', true)
             .select('categories', 'slugified_categories')
             .all();
 

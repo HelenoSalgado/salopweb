@@ -4,7 +4,7 @@ date: "2025-11-25"
 categories:
   - Física
   - Aristóteles
-description: "Notas sobre a filosofia da natureza em Aristóteles - baseadas no Comentário de S. Tomás de Aquino à Física de Aristóteles."
+description: "Notas sobre o Livro III da Física de Aristóteles — a concepção de movimento e o infinito como seu consequente intrínseco — baseadas no Comentário de S. Tomás de Aquino."
 published: true
 ---
 

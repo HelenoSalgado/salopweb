@@ -4,7 +4,7 @@ date: "2025-11-07"
 categories:
   - Física
   - Aristóteles
-description: "Notas sobre a filosofia da natureza em Aristóteles - baseadas no Comentário de S. Tomás de Aquino à Física de Aristóteles."
+description: "Notas sobre o Livro I da Física de Aristóteles — os primeiros princípios da natureza e do movimento — baseadas no Comentário de S. Tomás de Aquino."
 published: true
 ---
 

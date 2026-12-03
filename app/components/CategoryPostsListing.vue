@@ -40,6 +40,7 @@ const ogImage = buildOgImageMeta(siteUrl, DEFAULT_OG_IMAGE_PATH, { alt: title })
 useSeoMeta({
   title,
   description,
+  robots: 'noindex, follow',
   ogTitle: title,
   ogDescription: description,
   ogImage: ogImage.url,

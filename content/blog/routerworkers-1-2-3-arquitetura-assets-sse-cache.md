@@ -10,7 +10,7 @@ categories:
 published: true
 ---
 
-Quando publiquei a primeira versão do [RouterWorkers](/blog/routerworkers), o objetivo central era claro: oferecer um roteador minimalista, com zero dependências externas e foco absoluto em *Cold Start* e baixa pegada de memória para **Cloudflare Workers**.
+Quando publiquei a primeira versão do [RouterWorkers](/blog/routerworkers/), o objetivo central era claro: oferecer um roteador minimalista, com zero dependências externas e foco absoluto em *Cold Start* e baixa pegada de memória para **Cloudflare Workers**.
 
 Contudo, à medida que uma API cresce — exigindo distribuição de arquivos estáticos protegidos (`env.ASSETS`), respostas em *streaming* via *Server-Sent Events* (SSE), cabeçalhos estritos de segurança e invalidação cruzada de cache na borda —, um roteador básico começa a exigir contornos manuais. O código passa a acumular interceptações fora do roteador para lidar com *preflights* (`OPTIONS`) e arquivos estáticos, clonagens redundantes de `Response` e malabarismos para enviar *streams* ou invalidar rotas parametrizadas.
 

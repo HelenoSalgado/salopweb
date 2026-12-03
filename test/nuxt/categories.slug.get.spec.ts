@@ -102,15 +102,18 @@ describe('GET /api/categories/:slug', async () => {
     expect(mockQueryBuilder.skip).toHaveBeenCalledWith(2);
   });
 
-  it('should return empty results for a category with no posts', async () => {
+  it('should return 404 for a category with no published posts', async () => {
     const category = 'empty-category';
     mockQueryBuilder.count.mockResolvedValue(0);
     mockQueryBuilder.all.mockResolvedValue([]);
 
-    const response = await $fetch<PostsPagination<CardPost[]>>(`/api/categories/${category}`);
+    await expect(
+      $fetch(`/api/categories/${category}`)
+    ).rejects.toMatchObject({
+      statusCode: 404,
+    });
 
+    expect(mockQueryBuilder.where).toHaveBeenCalledWith('published', '=', true);
     expect(mockQueryBuilder.where).toHaveBeenCalledWith('slugified_categories', 'LIKE', `%"${category}"%`);
-    expect(response.posts.length).toBe(0);
-    expect(response.totalPages).toBe(0);
   });
 });

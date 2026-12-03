@@ -28,6 +28,10 @@ export default {
     '/api/**': { trailingSlash: false },
     '/rss.xml': { trailingSlash: false },
     '/sitemap.xml': { trailingSlash: false },
+    '/200': { trailingSlash: false, headers: { 'X-Robots-Tag': 'noindex, nofollow' } },
+    '/200.html': { trailingSlash: false, headers: { 'X-Robots-Tag': 'noindex, nofollow' } },
+    '/404': { trailingSlash: false, headers: { 'X-Robots-Tag': 'noindex, nofollow' } },
+    '/404.html': { trailingSlash: false, headers: { 'X-Robots-Tag': 'noindex, nofollow' } },
     '/**': {
       trailingSlash: true
     },

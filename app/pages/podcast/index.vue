@@ -3,7 +3,12 @@
         <h1>Podcast - NotebookLM</h1>
         <p>Episódios sobre filosofia, teologia e tecnologia, gerados com o auxílio de IA.</p>
 
-        <section v-for="episode in episodes" :key="episode.path" class="podcast-episode">
+        <section
+            v-for="episode in episodes"
+            :id="getEpisodeSlug(episode.path)"
+            :key="episode.path"
+            class="podcast-episode"
+        >
             <h2>{{ episode.title }}</h2>
             <p style="margin-bottom: 2.5rem;">{{ episode.description }}</p>
 
@@ -16,7 +21,7 @@
                         <em>{{ episode.sourceName }}</em>
                     </a>
                 </p>
-                <SharePost :post-title="episode.title" :post-url="buildCanonicalUrl(siteUrl, episode.path)" />
+                <SharePost :post-title="episode.title" :post-url="getEpisodeShareUrl(episode.path)" />
             </div>
         </section>
     </div>
@@ -38,6 +43,12 @@ const { data: episodes } = await useFetch<PodcastEpisode[]>('/api/podcasts');
 const title = "Podcast - NotebookLM";
 const description = "Explore episódios de podcast sobre filosofia, teologia, tecnologia e mais. Conteúdo aprofundado gerado com o auxílio de IA.";
 const canonicalUrl = buildCanonicalUrl(siteUrl, '/podcast/');
+const getEpisodeSlug = (path?: string): string =>
+  (path || '').replace(/\/+$/, '').split('/').pop() || '';
+const getEpisodeShareUrl = (path?: string): string => {
+  const slug = getEpisodeSlug(path);
+  return slug ? `${canonicalUrl}#${slug}` : canonicalUrl;
+};
 const ogImage = buildOgImageMeta(siteUrl, DEFAULT_PODCAST_OG_IMAGE_PATH, {
   fallbackPath: DEFAULT_PODCAST_OG_IMAGE_PATH,
   alt: title,

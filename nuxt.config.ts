@@ -116,6 +116,13 @@ export default defineNuxtConfig({
     "@nuxtjs/sitemap",
   ],
 
+  sitemap: {
+    exclude: [
+      '/blog/categorias/**',
+      '/blog/pagina/**',
+    ],
+  },
+
   nuxtLite: {
     optimizeCss: true,
     cleanHtml: true,

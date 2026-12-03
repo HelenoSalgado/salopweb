@@ -37,12 +37,15 @@ if (page > 1 && page > (data.value?.totalPages ?? 0)) {
 
 const siteUrl = useRuntimeConfig().public.site.url;
 const title = page > 1 ? `Escritos Recentes — Página ${page}` : 'Escritos Recentes';
-const description = 'Explore todos os posts do blog.';
+const description = page > 1
+  ? `Explore os posts do blog — Página ${page}.`
+  : 'Explore todos os posts do blog.';
 const ogImage = buildOgImageMeta(siteUrl, DEFAULT_OG_IMAGE_PATH, { alt: title });
 
 useSeoMeta({
   title,
   description,
+  ...(page > 1 ? { robots: 'noindex, follow' } : {}),
   ogTitle: title,
   ogDescription: description,
   ogImage: ogImage.url,

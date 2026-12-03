@@ -25,11 +25,10 @@ export default defineEventHandler(async (event: H3Event) => {
         const totalPosts = await baseQuery().count();
 
         if (totalPosts === 0) {
-            return { 
-                posts: [], 
-                totalPages: 0, 
-                categoryName: '' 
-            } as PostsPagination<CardPost[]>;
+            throw createError({
+                statusCode: 404,
+                message: 'Categoria não encontrada'
+            });
         }
 
         // Buscar nome da categoria
