@@ -30,7 +30,7 @@ const homeUrl = buildCanonicalUrl(siteUrl, '/');
 const ogImage = buildOgImageMeta(siteUrl, DEFAULT_OG_IMAGE_PATH, { alt: homeTitle });
 
 useSeoMeta({
-  title: homeTitle,
+  title: 'Arquiteto de Sistemas & Engenheiro de Software',
   description: homeDescription,
   ogTitle: homeTitle,
   ogDescription: homeDescription,
