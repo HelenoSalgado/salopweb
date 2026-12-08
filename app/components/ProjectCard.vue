@@ -25,12 +25,13 @@ const legacy = computed(() => !isFeatured(props.project) ? props.project : null)
   <article v-if="featured" class="featured-card">
     <!-- Preview Visual / Mockup -->
     <div class="card-media">
-      <img
+      <NuxtImg
         :src="featured.image"
         :alt="`Prévia de ${featured.title}`"
         loading="lazy"
         class="card-image"
-      >
+        format="webp"
+      />
       <span class="category-badge">{{ featured.categoryLabel }}</span>
     </div>
 
@@ -140,10 +141,10 @@ const legacy = computed(() => !isFeatured(props.project) ? props.project : null)
   object-fit: cover;
   object-position: center top;
   transition: transform 0.4s ease;
-  margin: 0 !important;
-  padding: 0 !important;
-  background-color: transparent !important;
-  border-radius: 0 !important;
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+  border-radius: 0;
 }
 
 .featured-card:hover .card-image {
@@ -176,20 +177,20 @@ const legacy = computed(() => !isFeatured(props.project) ? props.project : null)
 }
 
 .card-title {
-  margin: 0 0 0.75rem 0 !important;
+  margin: 0 0 0.75rem 0;
   font-family: var(--font-serif);
-  font-size: 1.65rem !important;
+  font-size: 1.65rem;
   font-weight: 700;
   color: var(--color-text-heading);
   letter-spacing: -0.015em;
 }
 
 .card-description {
-  font-family: var(--font-sans) !important;
-  font-size: 0.95rem !important;
-  line-height: 1.6 !important;
-  color: var(--color-text-secondary) !important;
-  margin: 0 0 1.25rem 0 !important;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin: 0 0 1.25rem 0;
   flex-grow: 1;
 }
 
@@ -228,7 +229,7 @@ const legacy = computed(() => !isFeatured(props.project) ? props.project : null)
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 600;
-  text-decoration: none !important;
+  text-decoration: none;
   transition: all 0.2s ease;
 }
 

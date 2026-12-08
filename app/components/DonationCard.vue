@@ -86,7 +86,7 @@ const config = DONATION_CONFIG;
 
 .qrcode-image {
   width: 100%;
-  max-width: 280px;
+  max-width: 500px;
   height: auto;
   aspect-ratio: 1 / 1;
   display: block;
@@ -95,11 +95,11 @@ const config = DONATION_CONFIG;
 }
 
 .qrcode-caption {
-  margin-top: 1rem !important;
-  font-family: var(--font-sans) !important;
-  font-size: 0.95rem !important;
-  line-height: 1.45 !important;
-  color: var(--color-text-secondary) !important;
+  margin-top: 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
   max-width: 380px;
 }
 
@@ -218,9 +218,9 @@ const config = DONATION_CONFIG;
 
 /* Estado quando copiado */
 .copy-btn.is-copied {
-  background-color: #10b981 !important;
-  border-color: #10b981 !important;
-  color: #ffffff !important;
+  background-color: #10b981;
+  border-color: #10b981;
+  color: #ffffff;
 }
 
 .copy-btn.is-copied .icon-copy {
@@ -262,7 +262,7 @@ const config = DONATION_CONFIG;
 }
 
 .copy-btn-text.is-copied {
-  color: #10b981 !important;
+  color: #10b981;
   text-decoration: none;
 }
 

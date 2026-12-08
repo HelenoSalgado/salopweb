@@ -23,7 +23,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     description: 'Leitor bíblico nativo em Kotlin Multiplatform. Detecta referências na área de transferência e abre versículos instantaneamente em janelas flutuantes com SQLite embutido e suporte a Hyprland, Windows e Android.',
     category: 'desktop',
     categoryLabel: 'Desktop & Linux',
-    image: '/images/projects/bereia-verse.webp',
+    image: '/images/projects/bereia-verse.png',
     tags: ['Kotlin', 'Compose Desktop', 'Android', 'SQLite', 'Hyprland'],
     githubUrl: 'https://github.com/HelenoSalgado/bereia-verse',
     highlights: ['Detecção de Clipboard', 'Widget Hyprland', 'Offline First']
@@ -72,7 +72,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     description: 'SaaS contábil para consulta, validação e download em lote de NF-e/XMLs, com autenticação JWT multi-tenant e faturamento automatizado via gateway Asaas.',
     category: 'saas',
     categoryLabel: 'SaaS Comercial',
-    image: '/images/projects/guicont.svg',
+    image: '/images/projects/guicont.png',
     tags: ['PHP / Laravel', 'API REST', 'JWT', 'Asaas Gateway'],
     githubUrl: 'https://github.com/HelenoSalgado/guicont-emissor-xml',
     highlights: ['Download em Lote', 'Multi-CNPJ', 'Integração Asaas']
@@ -84,7 +84,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     description: 'Repositório acadêmico de artigos abertos em Markdown, equipado com busca textual veloz em SQLite FTS5 (BM25) e pipeline de geração automatizada de capas.',
     category: 'ai',
     categoryLabel: 'Publicações & Dados',
-    image: '/images/projects/openscimd.webp',
+    image: '/images/projects/openscimd.png',
     tags: ['Markdown', 'SQLite FTS5 / BM25', 'Nuxt 4'],
     githubUrl: 'https://github.com/HelenoSalgado/openscimd',
     highlights: ['Busca FTS5 / BM25', 'Open Access', 'Geração de Capas']

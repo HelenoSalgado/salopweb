@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue';
-import { FEATURED_PROJECTS, CATEGORIES, type ProjectCategory } from '~~/app/data/featured-projects';
+import { computed, ref } from 'vue';
+import { CATEGORIES, FEATURED_PROJECTS, type ProjectCategory } from '~~/app/data/featured-projects';
 import {
   DEFAULT_OG_IMAGE_PATH,
   buildCanonicalUrl,
@@ -24,8 +24,8 @@ const filteredProjects = computed(() => {
   return FEATURED_PROJECTS.filter(project => project.category === activeCategory.value);
 });
 
-const homeTitle = 'Heleno Salgado — Arquiteto de Sistemas & Engenheiro de Software';
-const homeDescription = 'Portfólio de Heleno Salgado. Projetos em Kotlin Multiplatform, Inteligência Artificial local (RAG), Cloudflare Workers, Linux (Hyprland) e Nuxt.';
+const homeTitle = 'Portifólio';
+const homeDescription = 'Veja meus projetos em Kotlin Multiplatform, Inteligência Artificial local (RAG), Cloudflare Workers, Linux (Hyprland) e Nuxt.';
 const homeUrl = buildCanonicalUrl(siteUrl, '/');
 const ogImage = buildOgImageMeta(siteUrl, DEFAULT_OG_IMAGE_PATH, { alt: homeTitle });
 
@@ -99,8 +99,8 @@ useHead({
       </p>
 
       <div class="hero-actions">
-        <a href="#projetos" class="cta-primary">Explorar Projetos Selecionados ↓</a>
-        <NuxtLink to="/blog" class="cta-secondary">Ler Escritos & Ensaios →</NuxtLink>
+        <a href="#projetos" class="cta-primary">Explorar Projetos Selecionados <IconsArrowDown/></a>
+        <NuxtLink to="/blog" class="cta-secondary">Ler Escritos & Ensaios <IconsArrowRight/></NuxtLink>
       </div>
 
       <!-- Grid de Especialidades -->
@@ -195,7 +195,8 @@ useHead({
           class="github-link"
         >
           <IconsGithub class="gh-icon" />
-          <span>Ver todos os repositórios no GitHub →</span>
+          Ver todos os repositórios no GitHub
+          <IconsArrowRight/>
         </a>
       </div>
     </section>
@@ -304,7 +305,7 @@ useHead({
 }
 
 .hero-title {
-  margin: 0 0 1.5rem 0 !important;
+  margin: 0 0 1.5rem 0;
   font-family: var(--font-serif);
   font-size: clamp(2.4rem, 5vw, 3.4rem);
   font-weight: 700;
@@ -315,12 +316,12 @@ useHead({
 }
 
 .hero-bio {
-  font-family: var(--font-sans) !important;
-  font-size: clamp(1.1rem, 2vw, 1.25rem) !important;
-  line-height: 1.8 !important;
-  color: var(--color-text-secondary) !important;
+  font-family: var(--font-sans);
+  font-size: clamp(1.1rem, 2vw, 1.25rem);
+  line-height: 1.8;
+  color: var(--color-text-secondary);
   max-width: 860px;
-  margin: 0 0 2.2rem 0 !important;
+  margin: 0 0 2.2rem 0;
 }
 
 .hero-bio strong {
@@ -335,14 +336,20 @@ useHead({
   margin-bottom: 3.5rem;
 }
 
-.cta-primary {
-  background-color: var(--color-primary-button-bg);
-  color: var(--color-primary-button-text) !important;
+.cta-primary, .cta-secondary{
+  display: inline-flex;
+  align-items: center;
+  column-gap: .5rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 600;
   padding: 0.85rem 1.6rem;
   border-radius: 8px;
-  font-weight: 600;
-  text-decoration: none !important;
-  transition: all 0.2s ease;
+}
+
+.cta-primary {
+  background-color: var(--color-primary-button-bg);
+  color: var(--color-primary-button-text);
   box-shadow: 0 4px 14px rgba(var(--color-primary-rgb), 0.25);
 }
 
@@ -353,18 +360,13 @@ useHead({
 
 .cta-secondary {
   background-color: var(--color-background-elevated);
-  color: var(--color-text-primary) !important;
+  color: var(--color-text-primary);
   border: 1px solid var(--color-border);
-  padding: 0.85rem 1.6rem;
-  border-radius: 8px;
-  font-weight: 600;
-  text-decoration: none !important;
-  transition: all 0.2s ease;
 }
 
 .cta-secondary:hover {
   border-color: var(--color-primary);
-  color: var(--color-primary) !important;
+  color: var(--color-primary);
   transform: translateY(-2px);
 }
 
@@ -455,7 +457,7 @@ useHead({
 }
 
 .section-title {
-  margin: 0.4rem 0 1rem 0 !important;
+  margin: 0.4rem 0 1rem 0;
   font-family: var(--font-serif);
   font-size: clamp(2rem, 4vw, 2.7rem);
   font-weight: 700;
@@ -533,7 +535,7 @@ useHead({
   color: var(--color-primary);
   font-weight: 600;
   font-size: 1rem;
-  text-decoration: none !important;
+  text-decoration: none;
   transition: transform 0.2s ease;
 }
 
@@ -599,9 +601,9 @@ useHead({
 }
 
 .pillar-card h3 {
-  margin: 0 0 0.8rem 0 !important;
+  margin: 0 0 0.8rem 0;
   font-family: var(--font-serif);
-  font-size: 1.45rem !important;
+  font-size: 1.45rem;
   color: var(--color-text-heading);
   font-weight: 700;
 }
@@ -633,7 +635,7 @@ useHead({
 }
 
 .cta-box h2 {
-  margin: 0 0 1rem 0 !important;
+  margin: 0 0 1rem 0;
   font-family: var(--font-serif);
   font-size: clamp(1.8rem, 3.5vw, 2.4rem);
   font-weight: 700;

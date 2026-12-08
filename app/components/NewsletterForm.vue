@@ -68,20 +68,20 @@
 }
 
 .newsletter-title {
-  margin: 0 0 0.4rem 0 !important;
+  margin: 0 0 0.4rem 0;
   font-family: var(--font-serif);
-  font-size: 1.35rem !important;
+  font-size: 1.35rem;
   font-weight: 600;
   color: var(--color-text-heading);
   letter-spacing: -0.01em;
 }
 
 .newsletter-description {
-  margin: 0 !important;
-  font-family: var(--font-sans) !important;
-  font-size: 0.95rem !important;
-  line-height: 1.5 !important;
-  color: var(--color-text-secondary) !important;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
 }
 
 .newsletter-form {
