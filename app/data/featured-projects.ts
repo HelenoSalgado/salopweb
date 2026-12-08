@@ -35,7 +35,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     description: 'Pipeline de extração de PDFs acadêmicos complexos via MinerU e vetorização FAISS para RAG local, preservando notas de rodapé e terminologia clássica conectada ao Ollama.',
     category: 'ai',
     categoryLabel: 'IA & Pipelines',
-    image: '/images/projects/saloppdf.svg',
+    image: '/images/projects/saloppdf.png',
     tags: ['Python', 'UV', 'MinerU', 'FAISS', 'Ollama', 'EPUB3'],
     githubUrl: 'https://github.com/HelenoSalgado/saloppdf',
     highlights: ['RAG Local', 'Indexação FAISS', 'Extração de Notas']
@@ -47,7 +47,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     description: 'Roteador ultrarrápido para Cloudflare Workers publicado no NPM. Desenvolvido em TypeScript 5.9 com zero dependências externas, grupos de rotas e suporte nativo a CORS.',
     category: 'cloud',
     categoryLabel: 'Cloud & Edge',
-    image: '/images/projects/routerworkers.svg',
+    image: '/images/projects/routerworkers.png',
     tags: ['TypeScript 5.9', 'Cloudflare Workers', 'NPM Package', 'Edge'],
     githubUrl: 'https://github.com/HelenoSalgado/routerworkers',
     npmUrl: 'https://www.npmjs.com/package/routerworkers',
