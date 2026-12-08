@@ -4,7 +4,7 @@ description: "Uma tradução do artigo de François Chollet argumentando contra 
 author: François Chollet
 date: '2026-12-07'
 categories:
-   - Inteligência Artificial
+   - IA
    - Tecnologia
    - Tradução
 published: true
