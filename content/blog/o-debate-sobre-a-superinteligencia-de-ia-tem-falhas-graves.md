@@ -10,8 +10,6 @@ categories:
 published: true
 ---
 
-# O Debate sobre a Superinteligência de IA Tem Falhas Graves
-
 ### *Por que um cientista da computação acredita que a superinteligência não vai acontecer*
 
 **Muitas pessoas foram pegas** de surpresa no último verão quando funcionários de uma das principais empresas de IA do mundo começaram a debater casualmente se seus produtos levariam à extinção humana. Tudo começou quando o pesquisador da Anthropic, Jacob Coxon, [anunciou](https://x.com/hilbertspaess/status/2097476196791709843?lang=en) seu pedido de demissão, alertando que seu empregador e a OpenAI estavam "correndo diretamente em direção à superinteligência que se auto-aperfeiçoa e apostando com as nossas vidas". Evan Hubinger, chefe de ciência de alinhamento da Anthropic, [respondeu](https://x.com/EvanHub/status/2097497037956891126): "Jacob está correto aqui — nós realmente acreditamos com toda a sinceridade que a IA poderia matar todos os humanos!" E o CEO da Anthropic, Dario Amodei, posteriormente [disse à CNN](https://www.cnn.com/2026/09/12/tech/anthropic-ceo-essay-ai): "Eu concordo com o Jacob muito mais do que discordo dele."

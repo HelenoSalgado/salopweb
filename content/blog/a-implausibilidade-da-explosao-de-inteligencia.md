@@ -10,8 +10,6 @@ categories:
 published: true
 ---
 
-# A Implausibilidade da Explosão de Inteligência
-
 Em 1965, [I. J. Good](https://en.wikipedia.org/wiki/I._J._Good) descreveu pela primeira vez a noção de "explosão de inteligência", no que se refere à inteligência artificial (IA):
 
 > "Defina-se uma máquina ultrainteligente como uma máquina que pode superar de longe todas as atividades intelectuais de qualquer homem, por mais inteligente que seja. Uma vez que o projeto de máquinas é uma dessas atividades intelectuais, uma máquina ultrainteligente poderia projetar máquinas ainda melhores; haveria, então, inquestionavelmente, uma 'explosão de inteligência', e a inteligência do homem seria deixada para trás. Assim, a primeira máquina ultrainteligente é a última invenção que o homem precisará fazer, desde que a máquina seja dócil o suficiente para nos dizer como mantê-la sob controle."
