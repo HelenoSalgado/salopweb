@@ -50,6 +50,7 @@ const calloutConfig = computed(() => {
   padding: 1rem;
   margin: 1.5rem 0;
   border-left-width: 4px;
+  border-left-style: solid;
   border-radius: 6px;
 
   &.callout-info {
