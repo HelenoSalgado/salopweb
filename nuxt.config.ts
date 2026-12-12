@@ -153,6 +153,8 @@ export default defineNuxtConfig({
       'page-leave-active',
       'page-leave-from',
       'page-leave-to',
+      'prose-figure',
+      'prose-caption',
     ],
   },
 
