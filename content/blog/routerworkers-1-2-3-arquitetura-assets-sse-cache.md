@@ -201,9 +201,8 @@ await group(app, { prefix: "/api" }, async (api) => {
 });
 ```
 
-::Callout{type="attention"}
-Em cenários de `CACHE HIT`, o `setCache` na versão `1.2.3` preserva integralmente o `status`, o corpo e os cabeçalhos originais da resposta armazenada (`response.clone()`), garantindo que cabeçalhos customizados e políticas de CORS sejam mantidos em todas as respostas cacheadas.
-::
+> [!WARNING]
+> Em cenários de `CACHE HIT`, o `setCache` na versão `1.2.3` preserva integralmente o `status`, o corpo e os cabeçalhos originais da resposta armazenada (`response.clone()`), garantindo que cabeçalhos customizados e políticas de CORS sejam mantidos em todas as respostas cacheadas.
 
 ---
 

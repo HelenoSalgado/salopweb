@@ -19,7 +19,7 @@ O Nicotine+, então, é uma interface gráfica que facilita o uso do *Soulseek*.
 
 Vale lembrar que, por ser uma rede mantida inteiramente pela comunidade, a boa convivência depende da reciprocidade. Recomendo definir ao menos uma pasta com as suas músicas para compartilhamento. Isso mantém a rede ativa e evita que outros usuários barrem seus downloads por identificá-lo como alguém que apenas consome (*leecher*).
 
-![Captura de tela ‣ aba download](/images/print-download-music-nicotine+.png)
+![Captura de tela ‣ aba download](/images/print-download-music-nicotine.png)
 
 ## Sonora
 
@@ -31,9 +31,8 @@ Para que o player apresente suas faixas, artistas e capas de álbuns perfeitamen
 
 ![Captura de tela ‣ player de música](/images/print-play-paula-fernandes-sonora.png)
 
-::Callout{type="note"}
-Vale frisar: o Sonora não quebra proteções de DRM nem burla assinaturas de streaming (serviços pagos continuam exigindo contas válidas). O objetivo deste artigo é apenas compartilhar um fluxo de software livre para áudio local e rádios, sem promover ou incentivar a pirataria.
-::
+> [!NOTE]
+> Vale frisar: o Sonora não quebra proteções de DRM nem burla assinaturas de streaming (serviços pagos continuam exigindo contas válidas). O objetivo deste artigo é apenas compartilhar um fluxo de software livre para áudio local e rádios, sem promover ou incentivar a pirataria.
 
 O Sonora também permite adicionar estações de rádio. Configurei as estações que eu gostava de ouvir na infância e que, talvez agora, eu comece a escutar com mais frequência.
 

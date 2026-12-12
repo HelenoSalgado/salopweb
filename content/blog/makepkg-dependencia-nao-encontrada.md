@@ -21,9 +21,8 @@ $ makepkg
 $ makepkg --install
 ```
 
-::Callout{type="star"}
-O nome do pacote final a ser instalado, depois do build, poderia também ser instalado com: `pacman -U nome-do-pacote.tar.zst`.
-::
+> [!IMPORTANT]
+> O nome do pacote final a ser instalado, depois do build, poderia também ser instalado com: `pacman -U nome-do-pacote.tar.zst`.
 
 Tanto faz ser o Insomia como outro software, por vezes, no momento da construção, uma dependência pode não ser encontrada, apesar de estar devidamente instalada. Sendo assim, poderíamos abrir o arquivo **PKGBUILD** e observar a lista de dependências necessárias, certificar que estão instaladas e proseguir a construção ignorando as dependências com a flag `--nodeps`.
 

@@ -187,7 +187,8 @@ export default defineNuxtConfig({
         '~~/transformers/category-slugifier.ts',
         '~~/transformers/convert-time-podcast.ts',
         '~~/transformers/defaults-global.ts',
-        '~~/transformers/math-font-detector.ts'
+        '~~/transformers/math-font-detector.ts',
+        '~~/transformers/github-alerts.ts'
       ],
     }
   },

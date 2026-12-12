@@ -14,11 +14,17 @@ const props = defineProps({
 const calloutConfig = computed(() => {
   switch (props.type) {
     case 'idea':
+    case 'tip':
       return { icon: IconIdea, class: 'callout-idea' };
     case 'attention':
+    case 'warning':
+    case 'caution':
       return { icon: IconAttention, class: 'callout-attention' };
     case 'star':
+    case 'important':
       return { icon: IconStar, class: 'callout-star' };
+    case 'info':
+    case 'note':
     default:
       return { icon: IconInfo, class: 'callout-info' };
   }

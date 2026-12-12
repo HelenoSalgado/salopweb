@@ -24,9 +24,8 @@ Sob o **XWayland**, o Wine mapeia ambas como janelas X11 reais independentes:
 
 Como consequência dessas regras de tamanho e do vínculo de diálogo, o Hyprland mantém ambas em modo flutuante (`floating = 1`), gerando duas janelas sobrepostas por foco em vez de um ladrilhamento nativo.
 
-::Callout{type="attention"}
-Mover a janela-mãe para um *workspace* especial (como `special:silent`) piora o cenário. Devido ao vínculo `WM_TRANSIENT_FOR`, o compositor trata o *scratchpad* como uma sobreposição ativa em todos os espaços, fazendo a janela-mãe aparecer fixa em todas as áreas de trabalho e bloquear os cliques nos demais programas.
-::
+> [!WARNING]
+> Mover a janela-mãe para um *workspace* especial (como `special:silent`) piora o cenário. Devido ao vínculo `WM_TRANSIENT_FOR`, o compositor trata o *scratchpad* como uma sobreposição ativa em todos os espaços, fazendo a janela-mãe aparecer fixa em todas as áreas de trabalho e bloquear os cliques nos demais programas.
 
 ## Solução no Hyprland
 
