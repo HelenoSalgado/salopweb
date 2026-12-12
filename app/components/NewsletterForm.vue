@@ -1,22 +1,20 @@
 <template>
   <div class="newsletter-card">
     <div class="newsletter-header">
-      <div class="newsletter-icon" aria-hidden="true">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect width="20" height="16" x="2" y="4" rx="2"/>
-          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-        </svg>
-      </div>
-      <div>
-        <h4 class="newsletter-title">Reflexões na sua caixa de entrada</h4>
-        <p class="newsletter-description">
-          Receba novos ensaios sobre teologia, filosofia clássica e computação diretamente no seu e-mail.
-        </p>
-      </div>
+      <h4 class="newsletter-title">Reflexões na sua caixa de entrada</h4>
+      <p class="newsletter-description">
+        Receba novos ensaios sobre teologia, filosofia clássica e computação diretamente no seu e-mail.
+      </p>
     </div>
 
     <form class="newsletter-form">
       <div class="input-wrapper">
+        <span class="input-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </span>
         <input
           id="newsletter-email"
           type="email"
@@ -48,23 +46,7 @@
 }
 
 .newsletter-header {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
   margin-bottom: 1.25rem;
-}
-
-.newsletter-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background-color: var(--color-background-hover);
-  color: var(--color-primary);
-  border: 1px solid var(--color-border);
 }
 
 .newsletter-title {
@@ -97,9 +79,24 @@
   align-items: center;
 }
 
+.input-icon {
+  position: absolute;
+  left: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+  transition: color 0.2s ease;
+}
+
+.input-wrapper:focus-within .input-icon {
+  color: var(--color-primary);
+}
+
 .newsletter-form input {
   width: 100%;
-  padding: 0.75rem 1rem;
+  padding: 0.75rem 1rem 0.75rem 2.4rem;
   border-radius: 8px;
   border: 1px solid var(--color-border);
   background-color: var(--color-background);
