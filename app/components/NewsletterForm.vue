@@ -39,14 +39,14 @@
   background-color: var(--color-background-elevated);
   border: 1px solid var(--color-border);
   border-radius: 12px;
-  padding: 1.75rem;
+  padding: 2rem 1.75rem;
   box-shadow: 0 4px 20px var(--color-shadow);
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
   margin: 1.5rem 0;
 }
 
 .newsletter-header {
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
 }
 
 .newsletter-title {
@@ -96,13 +96,13 @@
 
 .newsletter-form input {
   width: 100%;
-  padding: 0.75rem 1rem 0.75rem 2.4rem;
+  padding: 1rem 2.4rem 1rem 2.4rem;
   border-radius: 8px;
   border: 1px solid var(--color-border);
   background-color: var(--color-background);
   color: var(--color-text-primary);
   font-family: var(--font-sans);
-  font-size: 0.95rem;
+  font-size: 1rem;
   outline: none;
   transition: all 0.2s ease;
 }
@@ -191,7 +191,7 @@
 
 @media (max-width: 480px) {
   .newsletter-card {
-    padding: 1.25rem;
+    padding: 1.5rem 1.25rem;
   }
 
   .newsletter-form {
