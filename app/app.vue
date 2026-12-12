@@ -29,7 +29,9 @@ useHead({
     lang: 'pt-BR'
   },
   link: [
-    { rel: "icon", href: "/hsl-logo.ico", type: "image/x-icon" },
+    { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
+    { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+    { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     { rel: "alternate", type: "application/rss+xml", title: "RSS Feed", href: "/rss.xml" },
     { rel: 'canonical', href: canonicalUrl }
   ]

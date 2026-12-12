@@ -132,7 +132,7 @@
   width: 100%;
   max-width: 360px;
   position: fixed;
-  height: calc(100vh - var(--hextra-header-height));
+  height: calc(100dvh - var(--hextra-header-height));
   background-color: var(--color-sidebar-background);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
@@ -144,7 +144,8 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 2rem 1.5rem;
+  overflow-y: auto;
+  padding: 2rem 1.5rem max(1.5rem, env(safe-area-inset-bottom));
   box-sizing: border-box;
 }
 
@@ -189,6 +190,7 @@
   width: 100%;
   border-top: 1px solid var(--color-border);
   padding-top: 1.25rem;
+  flex-shrink: 0;
 }
 
 .hextra-sidebar-container .social-media a {
@@ -222,7 +224,7 @@
   top: var(--hextra-header-height);
   left: 0;
   width: 100vw;
-  height: calc(100vh - var(--hextra-header-height));
+  height: calc(100dvh - var(--hextra-header-height));
   background-color: var(--color-backdrop-overlay);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);

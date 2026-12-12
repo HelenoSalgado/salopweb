@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+  <defs>
+    <clipPath id="avatar-clip">
+      <circle cx="40" cy="40" r="39" />
+    </clipPath>
+  </defs>
+  <style>
+    .ring {
+      fill: none;
+      stroke: rgba(0, 0, 0, 0.16);
+      stroke-width: 2;
+    }
+    @media (prefers-color-scheme: dark) {
+      .ring {
+        stroke: rgba(255, 255, 255, 0.35);
+      }
+    }
+  </style>
+  <image href="data:image/webp;base64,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" x="0" y="0" width="80" height="80" clip-path="url(#avatar-clip)" />
+  <circle cx="40" cy="40" r="39" class="ring" />
+</svg>
