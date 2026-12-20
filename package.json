@@ -16,15 +16,15 @@
     "deploy": "wrangler pages deploy dist"
   },
   "dependencies": {
-    "nuxt-lite": "^0.0.10",
     "@nuxt/content": "^3.11.2",
     "@nuxt/image": "^2.0.0",
     "@nuxtjs/color-mode": "^4.0.0",
-    "better-sqlite3": "^12.6.2",
+    "better-sqlite3": "^13.2.0",
     "cheerio": "^1.2.0",
     "gray-matter": "^4.0.3",
     "ipx": "^3.1.1",
     "nuxt": "^4.3.1",
+    "nuxt-lite": "^0.0.10",
     "sitemap": "^9.0.0",
     "vue": "^3.5.28",
     "zod": "^4.3.6"

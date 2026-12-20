@@ -313,7 +313,6 @@ body {
         font-weight: 400;
         font-optical-sizing: auto;
         font-feature-settings: "kern" 1, "liga" 1;
-        text-align: justify;
       }
 
       & .prose-figure {
