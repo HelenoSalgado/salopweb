@@ -1,5 +1,5 @@
 ---
-title: "Enquanto os rivais pedem freio, o Google avança na IA"
+title: "Enquanto os Rivais Pedem Freio, o Google Avança na IA"
 description: "Com OpenAI e Anthropic clamando por regulamentação estatal, o Google aproveita o espaço para entregar modelos mais capazes, menos restritivos e focados em trabalho real."
 date: '2026-12-20'
 categories:

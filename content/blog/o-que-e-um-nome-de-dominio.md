@@ -1,5 +1,5 @@
 ---
-title: "O que é um nome de domínio?"
+title: "O Que é um Nome de Domínio?"
 description: "Entenda o que é um nome de domínio, como funciona o DNS e por que ele é essencial para seu site na internet."
 date: '2025-09-22'
 categories:

@@ -1,5 +1,5 @@
 ---
-title: "IA supervisionada e a visão do programador"
+title: "IA Supervisionada e a Visão do Programador"
 date: "2026-03-02"
 categories:
   - IA

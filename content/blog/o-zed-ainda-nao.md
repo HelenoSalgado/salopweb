@@ -1,5 +1,5 @@
 ---
-title: "Configuração Minimalista para VSCode/VSCodium e adiando o Zed"
+title: "Configuração Minimalista para VSCode/VSCodium e Adiando o Zed"
 description: "No final das contas o zed ainda não está pronto, apesar de ser um editor leve e elegante, ele ainda não está pronto - Vou persistir minha configuração minimalista para o VSCode aqui."
 date: '2025-09-22'
 categories:

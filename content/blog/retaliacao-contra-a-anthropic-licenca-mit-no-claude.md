@@ -1,5 +1,5 @@
 ---
-title: "Retaliação contra a Anthropic: a licença MIT + NO CLAUDE"
+title: "Retaliação Contra a Anthropic: a Licença MIT + NO CLAUDE"
 description: "Após a Anthropic anunciar novas restrições para seu próximo modelo de fronteira, a comunidade respondeu com a licença MITNC-1.0, proibindo a empresa de usar software e dados sob seus termos."
 date: '2026-12-19'
 categories:

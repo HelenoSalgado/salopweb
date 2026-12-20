@@ -1,5 +1,5 @@
 ---
-title: "Corrigindo dependência não encontrada pelo makepkg"
+title: "Corrigindo Dependência Não Encontrada Pelo Makepkg"
 description: "Aprenda a resolver problemas de dependência não encontrada ao usar o makepkg no Arch Linux, com dicas e soluções práticas."
 date: '2025-09-22'
 categories:

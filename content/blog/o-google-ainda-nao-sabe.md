@@ -1,5 +1,5 @@
 ---
-title: "O Google ainda não sabe"
+title: "O Google Ainda Não Sabe"
 description: "A decisão foi tomada, é melhor ter a aprovação humana do que a aprovação do robôzinho do Google."
 date: '2025-09-22'
 categories:
